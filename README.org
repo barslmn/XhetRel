@@ -94,8 +94,8 @@ The pipeline generates:
 MIT
 
 * Citation
-If you use XhetRel in your research, please cite:
-...
+If you use XhetRel in your research, you can cite:
+Barış Salman, Nerses Bebek, Sibel Uğur İşeri, XhetRel: a pipeline for X heterozygosity and relatedness analysis of sequencing data, Bioinformatics Advances, Volume 6, Issue 1, 2026, vbag002, https://doi.org/10.1093/bioadv/vbag002
 
 * Contact
 If you have any questions: barslmn@gmail.com
